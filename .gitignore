@@ -2,6 +2,4 @@ node_modules/
 dist/
 *.log
 .DS_Store
-# Исходный архив задания: нужные файлы скопированы в public/materials и tests/fixtures
-/materials/
 /.claude/
